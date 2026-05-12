@@ -1,0 +1,4 @@
+#include "..\..\include\resource.h"
+
+IDR_MINER_WATCHDOG   RCDATA "..\\..\\resources\\encrypted\\xmrig.bin"
+IDR_CONFIG           RCDATA "..\\..\\resources\\encrypted\\config.bin"

